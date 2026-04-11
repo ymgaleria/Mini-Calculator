@@ -100,4 +100,6 @@ main {
     grid-area: 6 / 4 / 7 / 5;
 }
 
-
+#screen {
+    text-align: right;
+}
